@@ -19,5 +19,11 @@ dist/
 .env
 .env.*
 
+# IDE
+.vscode/
+
+# Claude Code
+.claude/
+
 # Astro
 .astro/
