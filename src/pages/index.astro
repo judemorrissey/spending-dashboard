@@ -1,17 +1,45 @@
 ---
+import Dashboard from '../layouts/Dashboard.astro'
+import { loadStatements } from '../data/statements'
+import { loadAmazonData } from '../data/amazon'
+import { buildDashboardData } from '../data/build'
+import { fmt, fmtK } from '../utils/format'
 
+const transactions = loadStatements()
+const amazon = loadAmazonData()
+const data = buildDashboardData(transactions, [], [])
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<Dashboard>
+  <section>
+    <h2 style="font-family: var(--display); color: var(--text); margin-bottom: 24px;">
+      Data Layer Verification
+    </h2>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px;">
+      <div style="background: var(--surface); padding: 20px; border-radius: 8px; border: 1px solid var(--border);">
+        <div style="font-family: var(--mono); font-size: 10px; color: var(--text2); text-transform: uppercase; letter-spacing: 0.1em;">Grand Total</div>
+        <div style="font-family: var(--display); font-size: 28px; font-weight: 700; color: var(--accent);">{fmt(data.grandTotal)}</div>
+      </div>
+      <div style="background: var(--surface); padding: 20px; border-radius: 8px; border: 1px solid var(--border);">
+        <div style="font-family: var(--mono); font-size: 10px; color: var(--text2); text-transform: uppercase; letter-spacing: 0.1em;">Transactions</div>
+        <div style="font-family: var(--display); font-size: 28px; font-weight: 700; color: var(--text);">{data.totalTxns.toLocaleString()}</div>
+      </div>
+      <div style="background: var(--surface); padding: 20px; border-radius: 8px; border: 1px solid var(--border);">
+        <div style="font-family: var(--mono); font-size: 10px; color: var(--text2); text-transform: uppercase; letter-spacing: 0.1em;">Monthly Avg</div>
+        <div style="font-family: var(--display); font-size: 28px; font-weight: 700; color: var(--text);">{fmtK(Math.round(data.grandTotal / data.monthCount))}</div>
+      </div>
+      <div style="background: var(--surface); padding: 20px; border-radius: 8px; border: 1px solid var(--border);">
+        <div style="font-family: var(--mono); font-size: 10px; color: var(--text2); text-transform: uppercase; letter-spacing: 0.1em;">Years</div>
+        <div style="font-family: var(--display); font-size: 28px; font-weight: 700; color: var(--text);">{data.years[0]}&ndash;{data.years[data.years.length - 1]}</div>
+      </div>
+      <div style="background: var(--surface); padding: 20px; border-radius: 8px; border: 1px solid var(--border);">
+        <div style="font-family: var(--mono); font-size: 10px; color: var(--text2); text-transform: uppercase; letter-spacing: 0.1em;">Categories</div>
+        <div style="font-family: var(--display); font-size: 28px; font-weight: 700; color: var(--text);">{data.categories.length}</div>
+      </div>
+      <div style="background: var(--surface); padding: 20px; border-radius: 8px; border: 1px solid var(--border);">
+        <div style="font-family: var(--mono); font-size: 10px; color: var(--text2); text-transform: uppercase; letter-spacing: 0.1em;">Amazon Orders</div>
+        <div style="font-family: var(--display); font-size: 28px; font-weight: 700; color: var(--text);">{amazon.orders.length}</div>
+      </div>
+    </div>
+  </section>
+</Dashboard>
