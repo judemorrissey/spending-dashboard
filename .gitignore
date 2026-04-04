@@ -1,0 +1,21 @@
+# Personal data
+data/
+
+# Superpowers planning docs
+docs/superpowers/
+
+# OS
+.DS_Store
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment
+.env
+.env.*
+
+# Astro
+.astro/
