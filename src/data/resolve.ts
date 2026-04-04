@@ -1,7 +1,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 
-const PROJECT_ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../../')
+const PROJECT_ROOT = process.cwd()
 const DATA_DIR = path.join(PROJECT_ROOT, 'data', 'generated')
 const SAMPLE_DIR = path.join(PROJECT_ROOT, 'data-sample', 'generated')
 
