@@ -1,0 +1,48 @@
+{
+  "all_monthly": [
+    {"stmt": "2024-07", "total": 135.66, "txns": 2, "cats": {"Electronics \u2013 Gadgets": 89.99, "Home \u2013 Kitchen": 45.67}},
+    {"stmt": "2024-08", "total": 199.99, "txns": 1, "cats": {"Computer / Peripherals": 199.99}},
+    {"stmt": "2024-09", "total": 76.43, "txns": 1, "cats": {"Books": 76.43}},
+    {"stmt": "2024-10", "total": 134.56, "txns": 1, "cats": {"Home \u2013 Kitchen": 134.56}},
+    {"stmt": "2024-11", "total": 317.89, "txns": 2, "cats": {"Electronics \u2013 Gadgets": 267.89, "Gift Cards": 50.00}},
+    {"stmt": "2024-12", "total": 312.45, "txns": 1, "cats": {"Clothing": 312.45}},
+    {"stmt": "2025-01", "total": 94.23, "txns": 1, "cats": {"Books": 94.23}},
+    {"stmt": "2025-02", "total": 156.78, "txns": 1, "cats": {"Computer / Peripherals": 156.78}},
+    {"stmt": "2025-03", "total": 43.21, "txns": 1, "cats": {"Home \u2013 Kitchen": 43.21}}
+  ],
+  "chase_monthly": [
+    {"stmt": "2024-07", "total": 135.66, "txns": 2, "cats": {"Electronics \u2013 Gadgets": 89.99, "Home \u2013 Kitchen": 45.67}},
+    {"stmt": "2024-08", "total": 199.99, "txns": 1, "cats": {"Computer / Peripherals": 199.99}},
+    {"stmt": "2024-09", "total": 76.43, "txns": 1, "cats": {"Books": 76.43}},
+    {"stmt": "2024-10", "total": 134.56, "txns": 1, "cats": {"Home \u2013 Kitchen": 134.56}},
+    {"stmt": "2024-11", "total": 317.89, "txns": 2, "cats": {"Electronics \u2013 Gadgets": 267.89, "Gift Cards": 50.00}},
+    {"stmt": "2024-12", "total": 312.45, "txns": 1, "cats": {"Clothing": 312.45}},
+    {"stmt": "2025-01", "total": 94.23, "txns": 1, "cats": {"Books": 94.23}},
+    {"stmt": "2025-02", "total": 156.78, "txns": 1, "cats": {"Computer / Peripherals": 156.78}},
+    {"stmt": "2025-03", "total": 43.21, "txns": 1, "cats": {"Home \u2013 Kitchen": 43.21}}
+  ],
+  "top20": [
+    {"p": "Demo Wireless Mouse", "cat": "Computer / Peripherals", "amt": 199.99, "qty": 1},
+    {"p": "Demo Kitchen Knife Set", "cat": "Home \u2013 Kitchen", "amt": 180.23, "qty": 2},
+    {"p": "Demo Sci-Fi Novel Collection", "cat": "Books", "amt": 170.66, "qty": 3},
+    {"p": "Demo Bluetooth Speaker", "cat": "Electronics \u2013 Gadgets", "amt": 89.99, "qty": 1},
+    {"p": "Demo Winter Jacket", "cat": "Clothing", "amt": 312.45, "qty": 1},
+    {"p": "Demo USB-C Hub", "cat": "Computer / Peripherals", "amt": 156.78, "qty": 1},
+    {"p": "Demo Headphones", "cat": "Electronics \u2013 Gadgets", "amt": 267.89, "qty": 1},
+    {"p": "Demo Cutting Board", "cat": "Home \u2013 Kitchen", "amt": 43.21, "qty": 1}
+  ],
+  "grand_total": 1471.20,
+  "orders": [
+    {"id": "111-0000001-0000001", "date": "2024-07-10", "p": "Demo Bluetooth Speaker", "cat": "Electronics \u2013 Gadgets", "qty": 1, "amt": 89.99, "card": "x0000"},
+    {"id": "111-0000002-0000002", "date": "2024-07-25", "p": "Demo Kitchen Spatula", "cat": "Home \u2013 Kitchen", "qty": 1, "amt": 45.67, "card": "x0000"},
+    {"id": "111-0000003-0000003", "date": "2024-08-08", "p": "Demo Wireless Mouse", "cat": "Computer / Peripherals", "qty": 1, "amt": 199.99, "card": "x0000"},
+    {"id": "111-0000004-0000004", "date": "2024-09-10", "p": "Demo Sci-Fi Novel", "cat": "Books", "qty": 1, "amt": 76.43, "card": "x0000"},
+    {"id": "111-0000005-0000005", "date": "2024-10-08", "p": "Demo Kitchen Knife Set", "cat": "Home \u2013 Kitchen", "qty": 1, "amt": 134.56, "card": "x0000"},
+    {"id": "111-0000006-0000006", "date": "2024-11-08", "p": "Demo Headphones", "cat": "Electronics \u2013 Gadgets", "qty": 1, "amt": 267.89, "card": "x0000"},
+    {"id": "111-0000007-0000007", "date": "2024-11-15", "p": "Demo Gift Card Reload", "cat": "Gift Cards", "qty": 1, "amt": 50.00, "card": "x0000"},
+    {"id": "111-0000008-0000008", "date": "2024-12-08", "p": "Demo Winter Jacket", "cat": "Clothing", "qty": 1, "amt": 312.45, "card": "x0000"},
+    {"id": "111-0000009-0000009", "date": "2025-01-10", "p": "Demo Sci-Fi Novel Collection", "cat": "Books", "qty": 2, "amt": 94.23, "card": "x0000"},
+    {"id": "111-0000010-0000010", "date": "2025-02-08", "p": "Demo USB-C Hub", "cat": "Computer / Peripherals", "qty": 1, "amt": 156.78, "card": "x0000"},
+    {"id": "111-0000011-0000011", "date": "2025-03-08", "p": "Demo Cutting Board", "cat": "Home \u2013 Kitchen", "qty": 1, "amt": 43.21, "card": "x0000"}
+  ]
+}
