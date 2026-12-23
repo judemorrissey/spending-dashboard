@@ -2,6 +2,8 @@
 /data/
 !src/data/
 !tests/data/
+/docs/reference/
+/scripts/product_categories.json
 
 # Superpowers planning docs
 docs/superpowers/
