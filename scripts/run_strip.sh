@@ -14,10 +14,10 @@ fi
 
 source "$VENV/bin/activate"
 
-# Install pikepdf if missing
+# Install dependencies if missing
 if ! python3 -c "import pikepdf" 2>/dev/null; then
-  echo "Installing pikepdf..."
-  pip install pikepdf
+  echo "Installing dependencies..."
+  pip install -r "$SCRIPT_DIR/requirements.txt"
 fi
 
 python3 "$SCRIPT_DIR/strip_pdfs.py" "$@"
