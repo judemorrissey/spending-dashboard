@@ -34,4 +34,19 @@ describe('parseStatements', () => {
     const txns = parseStatements(SAMPLE_CSV)
     expect(typeof txns[0].amount).toBe('number')
   })
+
+  it('keeps commas and escaped quotes inside quoted fields', () => {
+    const csv = `date,stmt_year,stmt_month,category,desc,amount,order_id
+2024/09/03,2024,9,Electronics,"DEMO ""GADGET"" SHOP, INC. ANYTOWN CA",19.95,111-0000002-0000002`
+
+    const [txn] = parseStatements(csv)
+    expect(txn.desc).toBe('DEMO "GADGET" SHOP, INC. ANYTOWN CA')
+    expect(txn.amount).toBe(19.95)
+    expect(txn.orderId).toBe('111-0000002-0000002')
+  })
+
+  it('parses order_id with Windows line endings', () => {
+    const txns = parseStatements(SAMPLE_CSV.replaceAll('\n', '\r\n'))
+    expect(txns[1].orderId).toBe('111-0000001-0000001')
+  })
 })
