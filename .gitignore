@@ -1,0 +1,31 @@
+# Personal data
+/data/
+!src/data/
+!tests/data/
+/docs/reference/
+/scripts/product_categories.json
+
+# Superpowers planning docs
+docs/superpowers/
+
+# OS
+.DS_Store
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment
+.env
+.env.*
+
+# IDE
+.vscode/
+
+# Claude Code
+.claude/
+
+# Astro
+.astro/

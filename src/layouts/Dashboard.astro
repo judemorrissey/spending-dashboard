@@ -1,0 +1,63 @@
+---
+import '../styles/global.css'
+import { isDemo } from '../data/resolve'
+
+const demo = isDemo()
+---
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spending Dashboard</title>
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <div>
+        <div class="header-eyebrow">Spending Dashboard</div>
+        <h1 class="header-title">Phase 1 — Scaffold</h1>
+      </div>
+      {demo && <span class="demo-badge">Sample Data</span>}
+    </header>
+    <slot />
+  </div>
+</body>
+</html>
+
+<style>
+  .page { max-width: 1200px; margin: 0 auto; padding: 0 28px 100px; }
+  .header {
+    padding: 60px 0 48px;
+    border-bottom: 1px solid var(--border2);
+    margin-bottom: 48px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+  }
+  .header-eyebrow {
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--accent2);
+    margin-bottom: 12px;
+  }
+  .header-title {
+    font-family: var(--display);
+    font-size: 42px;
+    font-weight: 800;
+    color: var(--text);
+  }
+  .demo-badge {
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--amber);
+    background: var(--amber-dim);
+    padding: 4px 12px;
+    border-radius: 4px;
+    border: 1px solid rgba(245,166,35,0.2);
+  }
+</style>
